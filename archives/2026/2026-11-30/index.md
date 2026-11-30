@@ -1,0 +1,7 @@
+# [Slashdot](../../../README.md)
+
+## [Archives](../../index.md) for [2026](../index.md)
+
+### [Archives](../../index.md) for [2026-11-30](index.md)
+
+* [2026-11-30, 02:04:00](https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen](https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed)
