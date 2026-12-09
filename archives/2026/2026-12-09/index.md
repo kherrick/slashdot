@@ -4,4 +4,5 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 03:30:00](https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers](https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-09, 00:00:00](https://it.slashdot.org/story/26/12/08/2327220/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Anthropic, OpenAI Found Flaw In Weaker Version of Elliptic Curve Cryptography](https://it.slashdot.org/story/26/12/08/2327220/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed)
