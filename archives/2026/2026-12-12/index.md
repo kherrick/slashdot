@@ -4,4 +4,5 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 03:30:00](https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Mosquitoes More Attracted To 'Less Responsible' People At Festivals](https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-12, 00:00:00](https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Maryland Declares Emergency Amid Cyberattack On Unemployment Systems](https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed)
