@@ -4,4 +4,5 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 01:00:00](https://news.slashdot.org/story/26/12/14/2249229/wikimedias-hardware-costs-have-tripled-since-december-2025?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Wikimedia's Hardware Costs Have Tripled Since December 2025](https://news.slashdot.org/story/26/12/14/2249229/wikimedias-hardware-costs-have-tripled-since-december-2025?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-15, 00:00:00](https://tech.slashdot.org/story/26/12/14/2239230/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Cloudflare Signs $8.6 Billion AI Deal, Raises Revenue Forecasts](https://tech.slashdot.org/story/26/12/14/2239230/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts?utm_source=rss1.0mainlinkanon&utm_medium=feed)
