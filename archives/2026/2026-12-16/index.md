@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 22:00:00](https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [States Sue AI Companies Over 'Catastrophic' Risks](https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-16, 21:00:00](https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [UK Plans To Charge Every Household To Fund the BBC](https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-16, 20:00:00](https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Anna's Archive Shuts Down](https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-16, 19:00:00](https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Apple Announces $8.5 Billion Deal With Micron For Memory](https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory?utm_source=rss1.0mainlinkanon&utm_medium=feed)
