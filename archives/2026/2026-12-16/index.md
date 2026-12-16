@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 23:00:00](https://slashdot.org/story/26/12/16/2227243/microsoft-extends-classic-outlooks-life-support-to-at-least-2035?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Microsoft Extends Classic Outlook's Life Support To At Least 2035](https://slashdot.org/story/26/12/16/2227243/microsoft-extends-classic-outlooks-life-support-to-at-least-2035?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-16, 22:00:00](https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [States Sue AI Companies Over 'Catastrophic' Risks](https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-16, 21:00:00](https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [UK Plans To Charge Every Household To Fund the BBC](https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-16, 20:00:00](https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Anna's Archive Shuts Down](https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed)
