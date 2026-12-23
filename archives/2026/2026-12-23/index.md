@@ -4,4 +4,5 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 05:00:00](https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Chinese Satellite Weapon Test Marks 'Sputnik Moment' In New Space Race](https://tech.slashdot.org/story/26/12/23/0459205/chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-23, 00:00:00](https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [FTC Sues Roblox For Allegedly Deceiving Parents About Child Safety](https://yro.slashdot.org/story/26/12/22/2344230/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed)
