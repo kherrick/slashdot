@@ -1,5 +1,6 @@
 # [Slashdot](https://kherrick.github.io/slashdot/)
 
+* [2027-01-01, 00:00:00](https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Trump Signs 16-Year Ban On Chinese Vehicles](https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-31, 20:00:00](https://ask.slashdot.org/story/26/12/31/049207/ask-slashdot-was-2026-the-year-we-stopped-writing-code?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Ask Slashdot: Was 2026 the Year We Stopped Writing Code?](https://ask.slashdot.org/story/26/12/31/049207/ask-slashdot-was-2026-the-year-we-stopped-writing-code?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-31, 16:00:00](https://tech.slashdot.org/story/26/12/30/047213/in-2026-top-asian-automakers-outsold-americas-big-3-in-us-markets-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [In 2026, Top Asian Automakers Outsold America's 'Big 3' in US Markets for the First Time](https://tech.slashdot.org/story/26/12/30/047213/in-2026-top-asian-automakers-outsold-americas-big-3-in-us-markets-for-the-first-time?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-31, 12:00:00](https://tech.slashdot.org/story/26/12/31/0154249/ladybird-brings-its-from-scratch-browser-engine-to-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Ladybird Brings Its From-Scratch Browser Engine to Windows](https://tech.slashdot.org/story/26/12/31/0154249/ladybird-brings-its-from-scratch-browser-engine-to-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed)
@@ -14,10 +15,10 @@
 * [2026-12-30, 08:00:00](https://science.slashdot.org/story/26/12/30/0713256/spacex-plans-lunarlink-satellite-network-around-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [SpaceX Plans 'Lunarlink' Satellite Network Around Moon](https://science.slashdot.org/story/26/12/30/0713256/spacex-plans-lunarlink-satellite-network-around-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-30, 03:30:00](https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Leaked Audio Reveals Meta AI Chief's Stark Predictions About Humanity's Future](https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 * [2026-12-29, 23:00:00](https://news.slashdot.org/story/26/12/29/2136254/firefox-the-little-browser-that-could-now-drives-an-800-million-business?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Firefox, the Little Browser That Could, Now Drives an $800 Million Business](https://news.slashdot.org/story/26/12/29/2136254/firefox-the-little-browser-that-could-now-drives-an-800-million-business?utm_source=rss1.0mainlinkanon&utm_medium=feed)
-* [2026-12-29, 22:00:00](https://yro.slashdot.org/story/26/12/29/2113231/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-cyberattacks?utm_source=rss1.0mainlinkanon&utm_medium=feed) - [Wyoming Governor Declares State of Emergency, Deploys National Guard After Cyberattacks](https://yro.slashdot.org/story/26/12/29/2113231/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-cyberattacks?utm_source=rss1.0mainlinkanon&utm_medium=feed)
 
 ## [Archives](archives/index.md)
 
+* [2027](archives/2027/index.md)
 * [2026](archives/2026/index.md)
 * [2025](archives/2025/index.md)
 * [2024](archives/2024/index.md)
